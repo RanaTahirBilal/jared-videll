@@ -1,7 +1,4 @@
-
-<!DOCTYPE html>
-<html lang="en">
-<head>
+<!DOCTYPE html><html lang="en"><head>
     <!-- Meta Tags -->
     <meta charset="utf-8">
     <meta content="width=device-width, initial-scale=1, shrink-to-fit=no" name="viewport">
@@ -50,9 +47,30 @@
      "address":{"@type":"PostalAddress","addressLocality":"Haverford","addressRegion":"PA","addressCountry":"US"}}
     </script>
 <link rel="icon" type="image/svg+xml" href="speaker/img/favicon.svg">
+<style id="a11y-fixes">
+/* Accessibility, WCAG 2.2 AA. Added 2026-11-30. No layout or typography is changed by this block. */
+.a11y-skip{position:absolute;left:-9999px;top:0;z-index:100000;display:inline-block;
+ padding:12px 20px;background:#111;color:#fff;font:600 15px/1.2 system-ui,-apple-system,sans-serif;
+ text-decoration:underline;border-radius:0 0 4px 0}
+.a11y-skip:focus{left:0}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,
+summary:focus-visible,[tabindex]:focus-visible,[role="button"]:focus-visible{
+ outline-width:3px !important;outline-style:solid !important;outline-color:#1363DF !important;
+ outline-offset:2px !important;box-shadow:0 0 0 3px #1363DF !important}
+.side-menu a:focus-visible,.sidemenu_btn:focus-visible,.close_side_menu:focus-visible{
+ outline-width:3px !important;outline-style:solid !important;outline-color:#ffffff !important;
+ outline-offset:3px !important;box-shadow:0 0 0 3px #ffffff !important}
+@media (prefers-reduced-motion:reduce){
+ *,*::before,*::after{animation-duration:.001ms !important;animation-iteration-count:1 !important;
+ transition-duration:.001ms !important;scroll-behavior:auto !important}}
+
+/* measured colour corrections for this site */
+.side-menu{background-color:#5c72bc}.sub-title.main-color{color:#586eba}
+</style>
 </head>
 
-<body data-spy="scroll" data-target=".navbar" data-offset="90">
+<body data-spy="scroll" data-target=".navbar" data-offset="90"><a class="a11y-skip" href="#hero">Skip to main content</a>
+
 
 <!-- Preloader -->
 <div class="preloader">
@@ -74,7 +92,7 @@
         <div class="container">
             <div class="row">
                 <div class="col-12 col-lg-6 mt-auto mb-auto">
-                    <h4 class="top-text">Four decades in cardiovascular medicine. Thirteen years in uniform.</h4>
+                    <h4 class="top-text" data-a11y-id="0" role="presentation">Four decades in cardiovascular medicine. Thirteen years in uniform.</h4>
                 </div>
                 <div class="col-12 col-lg-6 mt-auto mb-auto">
                     <ul class="top-detail d-block d-lg-flex justify-content-center justify-content-lg-end">
@@ -110,7 +128,7 @@
                 </div>
                 <!--Side Menu Button-->
                 <div class="col-2">
-                    <a href="javascript:void(0)" class="sidemenu_btn" id="sidemenu_toggle">
+                    <a href="javascript:void(0)" class="sidemenu_btn" id="sidemenu_toggle" aria-label="Open the menu" aria-expanded="false">
                         <span></span>
                         <span></span>
                         <span></span>
@@ -150,11 +168,11 @@
         </nav>
 
         <div class="side-footer text-white w-100">
-            <p class="text-white">&copy; 2026 Jared Videll, DO</p>
+            <p class="text-white">© 2026 Jared Videll, DO</p>
         </div>
     </div>
 </div>
-<a id="close_side_menu" href="javascript:void(0);"></a>
+<a id="close_side_menu" href="javascript:void(0);" aria-label="Close the menu"></a>
 <!-- End side menu -->
 
 
@@ -169,8 +187,8 @@
   <div class="jv-hero-bg"></div>
   <div class="jv-hero-veil"></div>
   <div class="jv-hero-inner">
-    <p class="jv-kicker jv-lift" style="--d:.15s">Cardiologist &middot; Lieutenant Colonel, U.S. Army Reserve</p>
-    <h1 class="jv-name jv-lift" style="--d:.35s">Jared Videll, DO</h1>
+    <p class="jv-kicker jv-lift" style="--d:.15s">Cardiologist · Lieutenant Colonel, U.S. Army Reserve</p>
+    <h1 class="jv-name jv-lift" style="--d:.35s" data-a11y-id="1">Jared Videll, DO</h1>
     <p class="jv-sub jv-lift" style="--d:.62s">Cardiovascular medicine across the eastern United States since 1976,
        and Deputy Commander of the 48th Combat Support Hospital in Kuwait.</p>
     <a class="jv-cue jv-lift scroll" href="#about" style="--d:.9s" aria-label="Scroll to about">
@@ -190,28 +208,28 @@
                         <div class="col-12 col-md-6 col-lg-3 counter-cards text-center">
                             <div class="counter-card">
                                 <a class="counter-icon"><i class="las la-heartbeat"></i></a>
-                                <h4 class="counter-num">40+</h4>
+                                <h4 class="counter-num" data-a11y-id="2" role="presentation">40+</h4>
                                 <p class="counter-text">Years in cardiovascular medicine</p>
                             </div>
                         </div>
                         <div class="col-12 col-md-6 col-lg-3 counter-cards text-center">
                             <div class="counter-card">
                                 <a class="counter-icon"><i class="las la-user-md"></i></a>
-                                <h4 class="counter-num">1976</h4>
+                                <h4 class="counter-num" data-a11y-id="3" role="presentation">1976</h4>
                                 <p class="counter-text">Doctor of Osteopathy conferred</p>
                             </div>
                         </div>
                         <div class="col-12 col-md-6 col-lg-3 counter-cards text-center">
                             <div class="counter-card">
                                 <a class="counter-icon"><i class="las la-medal"></i></a>
-                                <h4 class="counter-num">13</h4>
+                                <h4 class="counter-num" data-a11y-id="4" role="presentation">13</h4>
                                 <p class="counter-text">Years, U.S. Army Reserve</p>
                             </div>
                         </div>
                         <div class="col-12 col-md-6 col-lg-3 counter-cards text-center">
                             <div class="counter-card">
                                 <a class="counter-icon"><i class="las la-award"></i></a>
-                                <h4 class="counter-num">3</h4>
+                                <h4 class="counter-num" data-a11y-id="5" role="presentation">3</h4>
                                 <p class="counter-text">Military decorations</p>
                             </div>
                         </div>
@@ -230,11 +248,11 @@
             <!-- Heading Area-->
             <div class="col-12 col-lg-6 text-center text-lg-left">
                     <div class="heading-area pl-lg-4 p-0">
-                        <h6 class="sub-title main-color">A Career in Two Uniforms</h6>
-                        <h2 class="title">About <strong>Dr. Videll</strong></h2>
+                        <h6 class="sub-title main-color" data-a11y-id="6" aria-level="2">A Career in Two Uniforms</h6>
+                        <h2 class="title" data-a11y-id="7">About <strong>Dr. Videll</strong></h2>
                         <p class="paragraph">Jared S. Videll earned a Bachelor of Education from the University of Miami and a Doctor of Osteopathy from the Philadelphia College of Osteopathic Medicine in 1976. He served his internal medicine residency at Atlantic City Medical Center, rising to chief resident, then held a dual fellowship in cardiovascular disease at Albert Einstein Medical Center and Deborah Heart and Lung Center.</p>
                         <p class="paragraph">In 2010, after more than three decades in practice, he joined the United States Army Reserve at the age of 55. He retired at the rank of Lieutenant Colonel, having served as Deputy Commander of the 48th Combat Support Hospital in Kuwait.</p>
-                        <p class="quote"><i class="las la-quote-left"></i> Of a career full of highlights, Marquis Who&rsquo;s Who records that he is most proud of his service in uniform.<i class="las la-quote-right"></i></p>
+                        <p class="quote"><i class="las la-quote-left"></i> Of a career full of highlights, Marquis Who’s Who records that he is most proud of his service in uniform.<i class="las la-quote-right"></i></p>
                         <a class="btn yellow-and-white-slider-btn scroll" href="#event-sec">THE FULL TIMELINE</a>
                     </div>
             </div>
@@ -255,7 +273,7 @@
         <div class="row">
             <div class="col-12 text-center">
                 <div class="about-heading heading-details">
-                    <h4 class="heading"><i class="las la-braille"></i>Clinical <strong>Focus</strong><i class="las la-braille"></i></h4>
+                    <h4 class="heading" data-a11y-id="8" aria-level="3"><i class="las la-braille"></i>Clinical <strong>Focus</strong><i class="las la-braille"></i></h4>
                     <p class="top-des"></p>
                 </div>
             </div>
@@ -266,7 +284,7 @@
                     <span class="pro-step blue">
                     <i class="las la-heartbeat"></i>
                     </span>
-                    <h4 class="services-heading">Cardiovascular Disease.</h4>
+                    <h4 class="services-heading" data-a11y-id="9" aria-level="3">Cardiovascular Disease.</h4>
                     <p class="services-des">Dual fellowship at Albert Einstein Medical Center and Deborah Heart and Lung Center, followed by four decades of clinical cardiology.</p>
                 </div>
             </div>
@@ -275,7 +293,7 @@
                     <span class="pro-step ">
                     <i class="las la-radiation"></i>
                     </span>
-                    <h4 class="services-heading">Nuclear Cardiology.</h4>
+                    <h4 class="services-heading" data-a11y-id="10" aria-level="3">Nuclear Cardiology.</h4>
                     <p class="services-des">Research fellow at Deborah Heart and Lung Center from 1981, in Browns Mills, New Jersey.</p>
                 </div>
             </div>
@@ -284,7 +302,7 @@
                     <span class="pro-step ">
                     <i class="las la-procedures"></i>
                     </span>
-                    <h4 class="services-heading">Intensive &amp; Cardiac Care.</h4>
+                    <h4 class="services-heading" data-a11y-id="11" aria-level="3">Intensive &amp; Cardiac Care.</h4>
                     <p class="services-des">Director of house staff for the intensive care and cardiac care units, North Philadelphia Health System.</p>
                 </div>
             </div>
@@ -293,7 +311,7 @@
                     <span class="pro-step ">
                     <i class="las la-stethoscope"></i>
                     </span>
-                    <h4 class="services-heading">Cardiac Stress Testing.</h4>
+                    <h4 class="services-heading" data-a11y-id="12" aria-level="3">Cardiac Stress Testing.</h4>
                     <p class="services-des">Director of the cardiac stress laboratory at Towanda Memorial Hospital, and of the clinical laboratory at Physician Care PC.</p>
                 </div>
             </div>
@@ -331,8 +349,8 @@
         <div class="row">
             <div class="col-12 text-center text-lg-left">
                 <div class="heading-area">
-                    <h6 class="sub-title main-color">Nineteen Seventy-Six Onward</h6>
-                    <h2 class="title">Career <strong>Timeline</strong></h2>
+                    <h6 class="sub-title main-color" data-a11y-id="13" aria-level="4">Nineteen Seventy-Six Onward</h6>
+                    <h2 class="title" data-a11y-id="14">Career <strong>Timeline</strong></h2>
                 </div>
             </div>
             <div class="col-12">
@@ -343,11 +361,11 @@
                             <div class="row no-gutters event-card">
                                 <div class="col-3 text-center event-date-area d-flex justify-content-center align-items-center">
                                     <div>
-                                        <h4 class="event-date">1976</h4>
+                                        <h4 class="event-date" data-a11y-id="15" aria-level="3">1976</h4>
                                     </div>
                                 </div>
                                 <div class="col-8 event-des text-left">
-                                    <h4 class="event-title">Doctor of Osteopathy</h4>
+                                    <h4 class="event-title" data-a11y-id="16" aria-level="3">Doctor of Osteopathy</h4>
                                     <span class="event-location"><i class="las la-map-marker"></i>Philadelphia College of Osteopathic Medicine</span>
                                 </div>
                                 <div class="col-1 d-flex justify-content-center align-items-center">
@@ -370,11 +388,11 @@
                             <div class="row no-gutters event-card">
                                 <div class="col-3 text-center event-date-area d-flex justify-content-center align-items-center">
                                     <div>
-                                        <h4 class="event-date">1979</h4>
+                                        <h4 class="event-date" data-a11y-id="17" aria-level="3">1979</h4>
                                     </div>
                                 </div>
                                 <div class="col-8 event-des text-left">
-                                    <h4 class="event-title">Chief Resident</h4>
+                                    <h4 class="event-title" data-a11y-id="18" aria-level="3">Chief Resident</h4>
                                     <span class="event-location"><i class="las la-map-marker"></i>Atlantic City Medical Center, New Jersey</span>
                                 </div>
                                 <div class="col-1 d-flex justify-content-center align-items-center">
@@ -397,11 +415,11 @@
                             <div class="row no-gutters event-card">
                                 <div class="col-3 text-center event-date-area d-flex justify-content-center align-items-center">
                                     <div>
-                                        <h4 class="event-date">1981</h4>
+                                        <h4 class="event-date" data-a11y-id="19" aria-level="3">1981</h4>
                                     </div>
                                 </div>
                                 <div class="col-8 event-des text-left">
-                                    <h4 class="event-title">Dual Fellowship, then Research Fellow</h4>
+                                    <h4 class="event-title" data-a11y-id="20" aria-level="3">Dual Fellowship, then Research Fellow</h4>
                                     <span class="event-location"><i class="las la-map-marker"></i>Albert Einstein Medical Center &amp; Deborah Heart and Lung Center</span>
                                 </div>
                                 <div class="col-1 d-flex justify-content-center align-items-center">
@@ -424,11 +442,11 @@
                             <div class="row no-gutters event-card">
                                 <div class="col-3 text-center event-date-area d-flex justify-content-center align-items-center">
                                     <div>
-                                        <h4 class="event-date">1984</h4>
+                                        <h4 class="event-date" data-a11y-id="21" aria-level="3">1984</h4>
                                     </div>
                                 </div>
                                 <div class="col-8 event-des text-left">
-                                    <h4 class="event-title">Assistant Director of Cardiology</h4>
+                                    <h4 class="event-title" data-a11y-id="22" aria-level="3">Assistant Director of Cardiology</h4>
                                     <span class="event-location"><i class="las la-map-marker"></i>Pritikin Longevity Center, Pennsylvania</span>
                                 </div>
                                 <div class="col-1 d-flex justify-content-center align-items-center">
@@ -451,11 +469,11 @@
                             <div class="row no-gutters event-card">
                                 <div class="col-3 text-center event-date-area d-flex justify-content-center align-items-center">
                                     <div>
-                                        <h4 class="event-date">1987</h4>
+                                        <h4 class="event-date" data-a11y-id="23" aria-level="3">1987</h4>
                                     </div>
                                 </div>
                                 <div class="col-8 event-des text-left">
-                                    <h4 class="event-title">Clinical Cardiologist &amp; Laboratory Director</h4>
+                                    <h4 class="event-title" data-a11y-id="24" aria-level="3">Clinical Cardiologist &amp; Laboratory Director</h4>
                                     <span class="event-location"><i class="las la-map-marker"></i>Physician Care PC, Towanda, Pennsylvania</span>
                                 </div>
                                 <div class="col-1 d-flex justify-content-center align-items-center">
@@ -478,11 +496,11 @@
                             <div class="row no-gutters event-card">
                                 <div class="col-3 text-center event-date-area d-flex justify-content-center align-items-center">
                                     <div>
-                                        <h4 class="event-date">1992</h4>
+                                        <h4 class="event-date" data-a11y-id="25" aria-level="3">1992</h4>
                                     </div>
                                 </div>
                                 <div class="col-8 event-des text-left">
-                                    <h4 class="event-title">Director of House Staff</h4>
+                                    <h4 class="event-title" data-a11y-id="26" aria-level="3">Director of House Staff</h4>
                                     <span class="event-location"><i class="las la-map-marker"></i>North Philadelphia Health System</span>
                                 </div>
                                 <div class="col-1 d-flex justify-content-center align-items-center">
@@ -505,11 +523,11 @@
                             <div class="row no-gutters event-card">
                                 <div class="col-3 text-center event-date-area d-flex justify-content-center align-items-center">
                                     <div>
-                                        <h4 class="event-date">1997</h4>
+                                        <h4 class="event-date" data-a11y-id="27" aria-level="3">1997</h4>
                                     </div>
                                 </div>
                                 <div class="col-8 event-des text-left">
-                                    <h4 class="event-title">Medical Director &amp; Chairperson of Clinical Medicine</h4>
+                                    <h4 class="event-title" data-a11y-id="28" aria-level="3">Medical Director &amp; Chairperson of Clinical Medicine</h4>
                                     <span class="event-location"><i class="las la-map-marker"></i>Girard Medical Center, Philadelphia</span>
                                 </div>
                                 <div class="col-1 d-flex justify-content-center align-items-center">
@@ -532,11 +550,11 @@
                             <div class="row no-gutters event-card">
                                 <div class="col-3 text-center event-date-area d-flex justify-content-center align-items-center">
                                     <div>
-                                        <h4 class="event-date">2010</h4>
+                                        <h4 class="event-date" data-a11y-id="29" aria-level="3">2010</h4>
                                     </div>
                                 </div>
                                 <div class="col-8 event-des text-left">
-                                    <h4 class="event-title">Commissioned, U.S. Army Reserve</h4>
+                                    <h4 class="event-title" data-a11y-id="30" aria-level="3">Commissioned, U.S. Army Reserve</h4>
                                     <span class="event-location"><i class="las la-map-marker"></i>Medical Corps</span>
                                 </div>
                                 <div class="col-1 d-flex justify-content-center align-items-center">
@@ -566,7 +584,7 @@
         <div class="row no-gutters">
             <div class="col-12 text-center">
                 <div class="heading-details">
-                    <h4 class="heading"><i class="las la-braille"></i>In Uniform<i class="las la-braille"></i></h4>
+                    <h4 class="heading" data-a11y-id="31" aria-level="3"><i class="las la-braille"></i>In Uniform<i class="las la-braille"></i></h4>
                     <p class="top-des"></p>
                 </div>
             </div>
@@ -639,8 +657,8 @@
         <div class="row">
             <div class="col-12 text-center text-lg-right">
                 <div class="heading-area">
-                    <h6 class="sub-title main-color">Honours, Decorations and Appointments</h6>
-                    <h2 class="title"><i class="las la-braille"></i>Recognition</h2>
+                    <h6 class="sub-title main-color" data-a11y-id="32" aria-level="4">Honours, Decorations and Appointments</h6>
+                    <h2 class="title" data-a11y-id="33"><i class="las la-braille"></i>Recognition</h2>
                 </div>
             </div>
             <div class="col-12 latest-courses">
@@ -652,13 +670,13 @@
                                 <div class="course-img">
                                     <div class="row no-gutters">
                                         <div class="col-12">
-                                            <img src="speaker/img/rec-1.jpg" alt="Who&rsquo;s Who in the World">
+                                            <img src="speaker/img/rec-1.jpg" alt="Who’s Who in the World">
                                         </div>
                                     </div>
                                 </div>
                                 <div class="course-content">
-                                    <h4 class="course-heading">Who&rsquo;s Who in the World</h4>
-                                    <span class="course-date">Marquis Who&rsquo;s Who, 2021</span>
+                                    <h4 class="course-heading" data-a11y-id="34" aria-level="3">Who’s Who in the World</h4>
+                                    <span class="course-date">Marquis Who’s Who, 2021</span>
                                 </div>
                             </div>
                         </div>
@@ -672,7 +690,7 @@
                                     </div>
                                 </div>
                                 <div class="course-content">
-                                    <h4 class="course-heading">Meritorious Service Medal</h4>
+                                    <h4 class="course-heading" data-a11y-id="35" aria-level="3">Meritorious Service Medal</h4>
                                     <span class="course-date">U.S. Army</span>
                                 </div>
                             </div>
@@ -687,7 +705,7 @@
                                     </div>
                                 </div>
                                 <div class="course-content">
-                                    <h4 class="course-heading">Fellow, American Society of Angiology</h4>
+                                    <h4 class="course-heading" data-a11y-id="36" aria-level="3">Fellow, American Society of Angiology</h4>
                                     <span class="course-date">Professional fellowship</span>
                                 </div>
                             </div>
@@ -702,7 +720,7 @@
                                     </div>
                                 </div>
                                 <div class="course-content">
-                                    <h4 class="course-heading">Medical Director, American Cancer Society</h4>
+                                    <h4 class="course-heading" data-a11y-id="37" aria-level="3">Medical Director, American Cancer Society</h4>
                                     <span class="course-date">Volunteer leadership</span>
                                 </div>
                             </div>
@@ -717,7 +735,7 @@
                                     </div>
                                 </div>
                                 <div class="course-content">
-                                    <h4 class="course-heading">State Peer Reviewer</h4>
+                                    <h4 class="course-heading" data-a11y-id="38" aria-level="3">State Peer Reviewer</h4>
                                     <span class="course-date">Keystone Peer Review Organization (KEPRO)</span>
                                 </div>
                             </div>
@@ -734,7 +752,7 @@
     <div class="row no-gutters">
         <div class="col-12 text-center">
             <div class="about-heading heading-details">
-                <h4 class="heading"><i class="las la-braille"></i>Get In <strong>Touch</strong><i class="las la-braille"></i></h4>
+                <h4 class="heading" data-a11y-id="39" aria-level="3"><i class="las la-braille"></i>Get In <strong>Touch</strong><i class="las la-braille"></i></h4>
                 <p class="top-des"></p>
             </div>
         </div>
@@ -743,7 +761,7 @@
         <div class="row">
             <div class="col-12 col-lg-6 contact-details text-center text-lg-left order-2 order-lg-1">
                 <div class="location-details">
-                    <h4 class="contact-heading">Jared Videll, <strong>DO</strong></h4>
+                    <h4 class="contact-heading" data-a11y-id="40" aria-level="3">Jared Videll, <strong>DO</strong></h4>
                     <p class="contact-address">Haverford, Pennsylvania, United States</p>
                     <ul class="contact-list">
                         <li><span>Telephone :</span> <a href="tel:+16092339120">609-233-9120</a></li>
@@ -771,19 +789,19 @@
                             <div class="col-sm-12" id="result"></div>
                             <div class="form-group">
                                 <label class="sr-only" for="first_name">First name</label>
-                                <input class="form-control" type="text" placeholder="First Name:" required id="first_name" name="firstName">
+                                <input class="form-control" type="text" placeholder="First Name:" required="" id="first_name" name="firstName">
                             </div>
                         </div>
                         <div class="col-6">
                             <div class="form-group">
                                 <label class="sr-only" for="last_name">Last name</label>
-                                <input class="form-control" type="text" placeholder="Last Name:" required id="last_name" name="lastName">
+                                <input class="form-control" type="text" placeholder="Last Name:" required="" id="last_name" name="lastName">
                             </div>
                         </div>
                         <div class="col-6">
                             <div class="form-group">
                                 <label class="sr-only" for="email">Email</label>
-                                <input class="form-control" type="email" placeholder="Email:" required id="email" name="email">
+                                <input class="form-control" type="email" placeholder="Email:" required="" id="email" name="email">
                             </div>
                         </div>
                         <div class="col-6">
@@ -795,7 +813,7 @@
                         <div class="col-12">
                             <div class="form-group">
                                 <label class="sr-only" for="message">Message</label>
-                                <textarea class="form-control" placeholder="Message" id="message" name="userMessage" required></textarea>
+                                <textarea class="form-control" placeholder="Message" id="message" name="userMessage" required=""></textarea>
                             </div>
                         </div>
                         <div class="col-12">
@@ -822,7 +840,7 @@
     <div class="container">
         <div class="row no-gutters">
             <div class="col-12 text-center pb-4">
-                <h6 class="sub-title main-color">Professional Memberships</h6>
+                <h6 class="sub-title main-color" data-a11y-id="41" aria-level="4">Professional Memberships</h6>
             </div>
             <div class="col-12">
                 <div id="sponser-tags" class="sponser-tags owl-carousel owl-theme">
@@ -860,18 +878,18 @@
         <div class="row align-items-center">
             <div class="col-lg-6">
                 <div class="footer-social text-center text-lg-left">
-                    <p class="m-0">Jared S. Videll, DO &middot; Doctor of Osteopathy, 1976</p>
+                    <p class="m-0">Jared S. Videll, DO · Doctor of Osteopathy, 1976</p>
                 </div>
             </div>
             <div class="col-lg-6">
                 <div class="copyright text-center text-lg-right">
-                    <p class="m-0">&copy; 2026 Jared Videll, DO. All rights reserved.</p>
+                    <p class="m-0">© 2026 Jared Videll, DO. All rights reserved.</p>
                 </div>
             </div>
         </div>
     </div>
 
-<p style="margin:18px 0 0;font-size:12px;line-height:1.5;opacity:.6;letter-spacing:.02em">made by <a href="https://ranatahirbilal.com" rel="nofollow noopener" target="_blank" style="color:inherit;text-decoration:none;border-bottom:1px solid currentColor">Rana Tahir Bilal</a></p>
+<p style="margin:18px 0 0;font-size:12px;line-height:1.5;letter-spacing:.02em;opacity:1;color:#45464a">made by <a href="https://ranatahirbilal.com" rel="nofollow noopener" target="_blank" style="color:inherit;text-decoration:none;border-bottom:1px solid currentColor">Rana Tahir Bilal</a> <span aria-hidden="true">›</span> <a href="accessibility.html" style="color:#45464a">Accessibility</a></p>
 </footer>
 <!--Footer End-->
 
@@ -1161,5 +1179,5 @@
 })(window.jQuery);
 </script>
 
-</body>
-</html>
+
+</body></html>
